@@ -52,7 +52,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-markdown": "^9.1.0",
-    "react-router-dom": "7.18.4",
+    "react-router-dom": "7.18.8",
     "remark-gfm": "^4.0.1",
     "zustand": "^5.0.13"
   },
